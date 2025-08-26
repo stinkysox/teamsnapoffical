@@ -1,0 +1,79 @@
+.footer {
+  background-color: beige;
+  padding: 50px 20px 30px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-title img {
+  height: 42px;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #d4af37; /* golden brand highlight */
+}
+
+.footer-tagline {
+  font-size: 15px;
+  color: #444;
+  margin-top: 12px;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+.footer-address {
+  font-size: 13px;
+  color: #666;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.footer-socials a {
+  color: #222;
+  font-size: 24px;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #d4af37; /* golden hover */
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 35px;
+  padding-top: 12px;
+  font-size: 13px;
+  color: #555;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
