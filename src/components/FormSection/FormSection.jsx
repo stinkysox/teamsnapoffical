@@ -37,7 +37,7 @@ Excited to connect with you!`;
 
     const encodedText = encodeURIComponent(text);
     window.open(
-      `https://wa.me/+917010154786
+      `https://wa.me/+916201498417
 
 
 
